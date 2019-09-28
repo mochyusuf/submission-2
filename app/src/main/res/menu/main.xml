@@ -11,6 +11,4 @@
         android:id="@+id/action_en"
         android:title="English"
         app:showAsAction="never"/>
-
-
 </menu>
