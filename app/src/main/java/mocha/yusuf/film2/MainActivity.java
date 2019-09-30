@@ -1,5 +1,7 @@
 package mocha.yusuf.film2;
 
+import android.content.Intent;
+import android.provider.Settings;
 import android.support.design.widget.TabLayout;
 import android.support.v4.app.Fragment;
 import android.support.v4.app.FragmentManager;
@@ -84,11 +86,9 @@ public class MainActivity extends AppCompatActivity {
     public boolean onOptionsItemSelected(MenuItem item) {
         int id = item.getItemId();
 
-        if (id == R.id.action_id) {
-            return true;
-        }
-
-        if (id == R.id.action_en) {
+        if (id == R.id.action_change) {
+            Intent mIntent = new Intent(Settings.ACTION_LOCALE_SETTINGS);
+            startActivity(mIntent);
             return true;
         }
 

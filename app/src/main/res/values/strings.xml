@@ -5,14 +5,19 @@
     <string name="hello_blank_fragment" tools:ignore="ExtraTranslation">Hello blank fragment</string>
 
     <string name="title">Title</string>
+    <string name="title_dummy">Lorem ipsum dolor sit amet</string>
     <string name="name">Name</string>
     <string name="year">Year</string>
+    <string name="year_dummy">2999</string>
     <string name="description">Description</string>
+    <string name="description_dummy">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum sed eros ut metus finibus efficitur at sit amet libero. Donec convallis diam mi, id efficitur nisl vestibulum mollis. Sed ut massa facilisis massa bibendum ultrices. Suspendisse potenti. Nulla mollis luctus auctor. Donec non lacinia nisi. Nunc magna diam, faucibus vitae consequat et, fermentum a massa. Aliquam pretium scelerisque felis eget ultrices. Fusce eu accumsan turpis. Cras facilisis metus ultrices arcu posuere gravida. Sed ac ante in odio placerat porta in vel neque. Nam consectetur dolor arcu, sed pretium nulla maximus in. Maecenas tellus purus, dignissim nec dolor luctus, fermentum vehicula tortor. Sed et enim libero.</string>
     <string name="score">Score</string>
+    <string name="score_dummy">100</string>
     <string name="movie_title">Movie Title</string>
     <string name="movie_description">Movie Description</string>
     <string name="tv_title">Tv Title</string>
     <string name="tv_description">Tv Description</string>
+    <string name="change_settings">Change Setting</string>
 
     <string-array name="data_image">
         <item>@drawable/poster_a_start_is_born</item>
